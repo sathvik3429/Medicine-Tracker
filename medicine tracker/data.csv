@@ -1,0 +1,5 @@
+patient_id,patient_name,medicine_name,time_slot,medicine_time,status,date
+101,Rahul,Paracetamol,Morning,08:00,Taken,2026-02-01
+101,Rahul,Vitamin C,Afternoon,14:00,Taken,2026-02-01
+101,Rahul,Calcium,Night,20:00,Not Taken,2026-02-01
+102,Sneha,Insulin,Morning,08:00,Pending,2026-02-01

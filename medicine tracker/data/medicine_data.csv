@@ -1,0 +1,4 @@
+patient_id,patient_name,email,medicine_name,time_slot,status
+P001,Ravi,ravi@gmail.com,Paracetamol,Morning,Taken
+P001,Ravi,ravi@gmail.com,Vitamins,Afternoon,Not Taken
+P002,Anita,anita@gmail.com,Insulin,Night,Taken
